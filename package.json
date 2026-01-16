@@ -1,5 +1,5 @@
 {
-  "name": "zulip-mcp-server",
+  "name": "@iflow-mcp/avisekrath-zulip-mcp-server",
   "version": "1.5.0",
   "description": "MCP server that exposes Zulip REST API capabilities as tools for LLMs",
   "main": "dist/server.js",
@@ -46,6 +46,6 @@
     "typescript": "^5.0.0"
   },
   "bin": {
-    "zulip-mcp-server": "./dist/server.js"
+    "iflow-mcp-avisekrath-zulip-mcp-server": "./dist/server.js"
   }
 }
